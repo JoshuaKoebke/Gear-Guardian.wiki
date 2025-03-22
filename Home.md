@@ -3,10 +3,8 @@ Welcome to the Gear-Guardian wiki!
 Welcome to the Car Maintenance Logger Wiki. This documentation provides an overview of the project, installation instructions, architecture details, feature descriptions, and guidelines for contributing. The Car Maintenance Logger app is designed to help car owners track maintenance records, log repairs, and receive predictive suggestions for upcoming services—all built as an Android app in Java using Android Studio.
 
 ---
-Car Maintenance Logger Wiki
----
-
 # Car Maintenance Logger Wiki
+---
 
 Welcome to the documentation site for the **Car Maintenance Logger** project. This site serves as a comprehensive guide covering the project's overview, installation instructions, features, architecture, future work, and contribution guidelines.
 
@@ -52,19 +50,19 @@ This project centralizes maintenance records, providing timely reminders and org
 
 ### Features
 ## Core Features
--Maintenance Logging:
+- Maintenance Logging:
 Input service details (e.g., service type, date, cost) to create maintenance records.
 
--Record Viewing:
+- Record Viewing:
 Display a list of all logged maintenance records with options to filter and search.
 
--CRUD Operations:
+- CRUD Operations:
 Perform create, read, update, and delete actions on maintenance records.
 
--Predictive Suggestions: (Planned)
+- Predictive Suggestions: (Planned)
 Use historical data to estimate when future services might be required.
 
--Reminders: (Planned)
+- Reminders: (Planned)
 Set up notifications for upcoming maintenance events.
 
 
@@ -84,41 +82,41 @@ CarMaintenanceLogger/
 │   └── AndroidManifest.xml          // App configuration and permissions
 └── README.md                        // Project overview
 
-##Key Components
--MainActivity.java:
+### Key Components
+- MainActivity.java:
 Handles user interactions, data input, and display logic.
 
--DatabaseHelper.java:
+- DatabaseHelper.java:
 Manages the creation, update, and CRUD operations for the SQLite database.
 
--XML Layouts:
+- XML Layouts:
 Define the user interface elements like text inputs, buttons, and list views.
 
-**Future Work
--Graphical Analysis:
+### Future Work
+- Graphical Analysis:
 Integrate charts to visualize maintenance trends and expense history.
 
--Cloud Synchronization:
+- Cloud Synchronization:
 Enable data backup and multi-device synchronization via Firebase or a similar service.
 
--Voice Input:
+- Voice Input:
 Implement voice-to-text functionality to allow users to add records using speech.
 
--Multi-Vehicle Support:
+- Multi-Vehicle Support:
 Allow users to manage maintenance logs for multiple vehicles.
 
 
-###FAQ
--What API level is required?
+### FAQ
+- What API level is required?
 
 The application supports Android API Level 21 (Android 5.0) and above.
 
--Which database is used for storing maintenance records?
+- Which database is used for storing maintenance records?
 
 The project uses SQLite for local data storage, managed by the DatabaseHelper class.
 
--How can I add a new maintenance record?
+- How can I add a new maintenance record?
 
 Enter the service type, date, and cost on the main screen, then tap the Add Record button to store the entry.
 
-###License
+### License
