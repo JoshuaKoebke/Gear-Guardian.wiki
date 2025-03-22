@@ -3,8 +3,7 @@ Welcome to the Gear-Guardian wiki!
 Welcome to the Car Maintenance Logger Wiki. This documentation provides an overview of the project, installation instructions, architecture details, feature descriptions, and guidelines for contributing. The Car Maintenance Logger app is designed to help car owners track maintenance records, log repairs, and receive predictive suggestions for upcoming services—all built as an Android app in Java using Android Studio.
 
 ---
-layout: default
-title: Car Maintenance Logger Wiki
+Car Maintenance Logger Wiki
 ---
 
 # Car Maintenance Logger Wiki
@@ -51,8 +50,8 @@ This project centralizes maintenance records, providing timely reminders and org
    ```bash
    git clone link
 
-Features
-Core Features
+### Features
+## Core Features
 Maintenance Logging:
 Input service details (e.g., service type, date, cost) to create maintenance records.
 
@@ -69,8 +68,12 @@ Reminders: (Planned)
 Set up notifications for upcoming maintenance events.
 
 
-Architecture
+### Architecture
 Project Structure
+
+
+
+
 CarMaintenanceLogger/
 ├── app/
 │   ├── src/main/java/com/example/carmaintenance/
