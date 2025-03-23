@@ -49,8 +49,8 @@ This project centralizes maintenance records, providing timely reminders and org
    ```bash
    https://github.com/JoshuaKoebke/Gear-Guardian
 
-### Features
-## Core Features
+## Features
+### Core Features
 - Maintenance Logging:
 Input service details (e.g., service type, date, cost) to create maintenance records.
 
@@ -67,7 +67,7 @@ Use historical data to estimate when future services might be required.
 Set up notifications for upcoming maintenance events.
 
 
-### Architecture
+## Architecture
 Project Structure
 
 
@@ -101,7 +101,7 @@ Manages the creation, update, and CRUD operations for the SQLite database.
 - XML Layouts:
 Define the user interface elements like text inputs, buttons, and list views.
 
-### Future Work
+## Future Work
 - Graphical Analysis:
 Integrate charts to visualize maintenance trends and expense history.
 
@@ -115,7 +115,7 @@ Implement voice-to-text functionality to allow users to add records using speech
 Allow users to manage maintenance logs for multiple vehicles.
 
 
-### FAQ
+## FAQ
 - What API level is required?
 
 The application supports Android API Level 21 (Android 5.0) and above.
@@ -128,5 +128,5 @@ The project uses SQLite for local data storage, managed by the DatabaseHelper cl
 
 Enter the service type, date, and cost on the main screen, then tap the Add Record button to store the entry.
 
-### License
+## License
 open source
