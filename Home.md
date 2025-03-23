@@ -6,7 +6,7 @@ Welcome to the Car Maintenance Logger Wiki. This documentation provides an overv
 # Car Maintenance Logger Wiki
 ---
 
-Welcome to the documentation site for the **Car Maintenance Logger** project. This site serves as a comprehensive guide covering the project's overview, installation instructions, features, architecture, future work, and contribution guidelines.
+Welcome to the documentation site for the Car Maintenance Logger. This site serves as a comprehensive guide covering the project's overview, installation instructions, features, architecture, future work, and contribution guidelines.
 
 ## Table of Contents
 - [Overview](#overview)
@@ -21,13 +21,14 @@ Welcome to the documentation site for the **Car Maintenance Logger** project. Th
 ## Overview
 
 ### Project Description
-**Car Maintenance Logger** is an Android application built using Java and Android Studio. It allows users to log vehicle maintenance records (such as oil changes and repairs), view historical service data, and eventually receive predictive suggestions for upcoming maintenance tasks.
+**Car Maintenance Logger** is an Android application built using Java and Android Studio. It allows users to log vehicle maintenance records (such as oil changes and repairs) and eventually receive predictive suggestions for upcoming maintenance tasks.
 
 ### Problem Addressed
-Many car owners face challenges tracking their vehicle's maintenance schedules, leading to:
+Many car owners face challenges tracking their vehicle's maintenance schedules, leading to
 - Missed service appointments
 - Increased repair costs over time
-- Inconsistent record-keeping
+- Inconsistent record keeping
+- Routine service reminders
 
 This project centralizes maintenance records, providing timely reminders and organized data to help users keep their vehicles in optimal condition.
 
@@ -105,7 +106,7 @@ Define the user interface elements like text inputs, buttons, and list views.
 Integrate charts to visualize maintenance trends and expense history.
 
 - Cloud Synchronization:
-Enable data backup and multi-device synchronization via Firebase or a similar service.
+Enable data backup and multi-device synchronization.
 
 - Voice Input:
 Implement voice-to-text functionality to allow users to add records using speech.
