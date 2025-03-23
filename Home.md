@@ -73,13 +73,21 @@ Project Structure
 
 
 CarMaintenanceLogger/
+
 ├── app/
+
 │   ├── src/main/java/com/example/carmaintenance/
+
 │   │   ├── MainActivity.java        // Main UI and logic handling
+
 │   │   └── DatabaseHelper.java      // SQLite database operations
+
 │   ├── src/main/res/layout/
+
 │   │   └── activity_main.xml        // UI layout design
+
 │   └── AndroidManifest.xml          // App configuration and permissions
+
 └── README.md                        // Project overview
 
 ### Key Components
@@ -120,3 +128,4 @@ The project uses SQLite for local data storage, managed by the DatabaseHelper cl
 Enter the service type, date, and cost on the main screen, then tap the Add Record button to store the entry.
 
 ### License
+open source
