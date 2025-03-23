@@ -46,7 +46,7 @@ This project centralizes maintenance records, providing timely reminders and org
 ### Installation Instructions
 1. **Clone the Repository:**
    ```bash
-   git clone link
+   https://github.com/JoshuaKoebke/Gear-Guardian
 
 ### Features
 ## Core Features
