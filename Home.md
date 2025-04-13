@@ -15,9 +15,10 @@ Welcome to the documentation site for the Car Maintenance Logger. This site serv
 - [Repair Suggestions mapping](#repair-suggestions-mapping)
 - [Architecture](#architecture)
 - [Future Work](#future-work)
-- [changelog](#changelog)
+- [Changelog](#changelog)
 - [Contributing](#contributing)
 - [FAQ](#faq)
+- [How to contribute](#how-to-contribute)
 - [License](#license)
 
 ## Overview
@@ -160,6 +161,14 @@ The project uses SQLite for local data storage, managed by the DatabaseHelper cl
 - How can I add a new maintenance record?
 
 Enter the service type, date, and cost on the main screen, then tap the Add Record button to store the entry.
+
+## How to contribute
+
+1. Fork the repository
+2. Create a new branch (`git checkout -b feature-xyz`)
+3. Commit your changes (`git commit -am 'Add new feature'`)
+4. Push to the branch (`git push origin feature-xyz`)
+5. Open a Pull Request
 
 ## License
 open source
