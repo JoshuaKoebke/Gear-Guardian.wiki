@@ -141,8 +141,8 @@ Allow users to manage maintenance logs for multiple vehicles.
 
 Keep track of project updates, features, and bug fixes across versions.
 
-| Version | Description                                                                                                                             | Status         |
-|---------|------------|-----------------------------------------------------------------------------------------------------------------------------------|----------------|
+| Version | Description| Status  |         
+|---------|------------|---------|
 | 1.0     | Initial release: Basic main menu with vehicle list, add vehicle feature, and simple car log page.                                       | Previous       |
 | 1.1     | Minor updates: UI improvements on the car log page, bug fixes with vehicle data, and improved SQLite interactions.                      | Current        |
 | 2.0     | Planned: Add predictive maintenance suggestions using repair-suggestions mapping, cloud backup integration, and enhanced notifications. | Future Planned |
